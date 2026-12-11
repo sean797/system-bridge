@@ -1,0 +1,6 @@
+[system-bridge]
+name=System Bridge (latest stable)
+baseurl=https://sean797.github.io/system-bridge/rpm/x86_64/
+enabled=1
+gpgcheck=0
+metadata_expire=1h
